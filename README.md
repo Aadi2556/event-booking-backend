@@ -1,7 +1,7 @@
 # WMT_IT_KU_02
 
 # Event Management Mobile Application
-**WMT_IT_KU_02** — SLIIT Kandy UNI  
+**WMT_IT_KU_02** - SLIIT Kandy UNI  
 **SE2020 - Web and Mobile Technologies**
 
 ### Group Members and Assigned Functions
